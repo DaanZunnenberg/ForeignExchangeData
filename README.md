@@ -44,3 +44,7 @@ python scripts/visualize.py 2025-01
 python scripts/visualize.py --all
 python scripts/visualize.py --all --resample 1h
 ```
+
+---
+
+_Last reviewed: 2026-08-31._
